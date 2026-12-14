@@ -1,0 +1,26 @@
+{
+  "name": "playwright_line-transfer",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suleemas/playwright_line-transfer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/suleemas/playwright_line-transfer/issues"
+  },
+  "homepage": "https://github.com/suleemas/playwright_line-transfer#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
